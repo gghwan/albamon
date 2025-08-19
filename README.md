@@ -118,7 +118,7 @@ app/src/main/java/com/albamon/app/
 - **개발자**: 김경환
 - **이메일**: gghwan93@gmail.com
 - **GitHub**: https://github.com/gghwan
-- **옆에 Contributor가 있는데, 본인 회사개발계정입니다.
+- **의아하실점**: 옆에 Contributor가 있는데, 본인 회사개발계정입니다.
 
 ---
 
