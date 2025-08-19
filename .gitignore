@@ -93,3 +93,4 @@ lint/tmp/
 # Temporary files
 *.tmp
 *.temp
+.idea/
