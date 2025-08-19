@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 알바몬 하이브리드 Android 앱
 
 알바몬 모바일 웹사이트의 기능을 네이티브 Android 앱으로 구현한 하이브리드 애플리케이션입니다.
@@ -117,8 +116,9 @@ app/src/main/java/com/albamon/app/
 ## 👨‍💻 개발자
 
 - **개발자**: 김경환
-- **이메일**: [이메일 주소]
+- **이메일**: gghwan93@gmail.com
 - **GitHub**: https://github.com/gghwan
+- **옆에 Contributor가 있는데, 본인 회사개발계정입니다.
 
 ---
 
